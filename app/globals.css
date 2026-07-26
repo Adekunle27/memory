@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Fraunces", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  scrollbar-width: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  background: #0a0908;
+  color: #ede6d8;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(176, 141, 87, 0.35);
+  color: #ede6d8;
+}
+
+/* Focus visibility kept accessible even on a dark, minimal canvas */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 1.5px solid #d9bb86;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.text-shadow-bronze {
+  text-shadow: 0 0 30px rgba(217, 187, 134, 0.25);
+}
